@@ -1,0 +1,105 @@
+/* #region fonts */
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('./resources/fonts/bebasneue/BebasNeue-Regular.ttf') format('truetype'),
+         url('./resources/fonts/bebasneue/BebasNeue-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Audiowide';
+    src: url('./resources/fonts/audiowide/Audiowide-Regular.ttf') format('truetype'),
+         url('./resources/fonts/audiowide/Audiowide-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+/* #endregion */
+
+/* #region root */
+:root {
+    --font-unit: min(10vh, 10vw, 100px);
+    --h1: calc(var(--font-unit) * 1);
+    --h2: calc(var(--font-unit) * 0.5);
+    --h3: calc(var(--font-unit) * 0.4);
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+/* #endregion */
+
+/* #region background */
+body {
+    background-color: #000;
+    background-image: url('./resources/images/starrynightsky.png');
+    /* background-repeat: no-repeat; */
+    text-align: center
+}
+
+.background-gradient {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background-image: linear-gradient(to right, #0000 0%, #000 45%, #000 55%, #0000 100%);
+    margin: 0;
+    z-index: -1;
+}
+/* #endregion */
+
+/* #region text */
+h1 {
+    color: #7af;
+    font-family: 'Bebas Neue', 'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif;
+    /* font-family: 'Bebas Neue'; */
+    font-weight: 1000;
+    font-size: var(--h1);
+}
+
+h2 {
+    color: #01c;
+    font-family: 'Audiowide', 'Courier New', Courier, monospace;
+    font-size: var(--h2);
+}
+
+h3 {
+    color: #35c;
+    font-family: 'Audiowide', 'Courier New', Courier, monospace;
+    font-size: var(--h3);
+    text-decoration: underline;
+}
+
+p {
+    color: #fff;
+}
+/* #endregion */
+
+/* #region title */
+.team-name {
+    margin: 0;
+    line-height: 1;
+}
+
+.team-number {
+    color: #01c;
+    margin-bottom: 0;
+    line-height: 1;
+    text-decoration: none;
+}
+/* #endregion */
+
+/* #region our team */
+.our-team {
+    width: 50vw;
+    border: 2px solid #fff;
+    background-color: #000;
+    border-radius: 10px;
+    margin: auto;
+}
+
+.our-team #column {
+
+}
+/* #endregion
