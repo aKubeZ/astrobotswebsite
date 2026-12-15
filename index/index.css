@@ -1,0 +1,33 @@
+/* #region title */
+.team-name {
+    margin: 0;
+    line-height: 1;
+}
+
+.team-number {
+    color: #01c;
+    margin-bottom: 0;
+    line-height: 1;
+    text-decoration: none;
+}
+/* #endregion */
+
+/* #region about */
+.about {
+    width: max(40vw, 40vh);
+    margin: auto;
+    border: 0.1vh solid #9ce;
+    border-radius: 1vh;
+    background-color: #002;
+    padding: 1vw;
+
+    & > img {
+        width: max(25vw, 40vh);
+        border-radius: 1vh;
+    }
+
+    & > p {
+        text-align: left;
+    }
+}
+/* #endregion */

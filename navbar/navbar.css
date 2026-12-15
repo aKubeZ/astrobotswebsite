@@ -1,0 +1,16 @@
+#navbar {
+    height: 5vh;
+    background-color: #004;
+    border-bottom: 0.1vh solid #404;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+    & > * {
+        margin: 1vh;
+        &:first-child {
+            margin-right: auto;
+        }
+    }
+}
