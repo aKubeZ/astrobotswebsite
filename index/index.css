@@ -16,6 +16,7 @@
 .about {
     width: max(50vw, 50vh);
     margin: auto;
+    margin-bottom: 2vh;
     border: 0.1vh solid #9ce;
     border-radius: 1vh;
     background-color: #002;
@@ -28,6 +29,35 @@
 
     & > p {
         text-align: left;
+    }
+}
+/* #endregion */
+
+/* #region members */
+.members {
+    width: max(65vw, 65vh);
+    background-color: #102;
+    border-radius: 1vh;
+    border: 0.1vh solid #c9e;
+}
+
+.members-grid {
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    grid-template-columns: repeat(5, auto);
+    row-gap: max(1vh, 1vw);
+
+    & > figure {
+        width: min-content;
+        margin: auto;
+    }
+
+    & > figure > div {
+        width: max(10vh, 10vw);
+        height: max(10vh, 10vw);
+        background-color: #aff;
+        border-radius: 1vh;
+        margin: auto;
     }
 }
 /* #endregion */

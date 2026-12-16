@@ -8,7 +8,10 @@
     align-items: center;
     
     & > * {
-        margin: 1vh;
+        margin: 1vw;
+        height: min-content;
+        text-decoration: none;
+        
         &:first-child {
             margin-right: auto;
         }
