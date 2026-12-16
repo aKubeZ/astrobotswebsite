@@ -2,7 +2,7 @@
     height: 5vh;
     background-color: #004;
     border-bottom: 0.1vh solid #404;
-    width: auto;
+    width: 100%;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -13,4 +13,7 @@
             margin-right: auto;
         }
     }
+
+    position: sticky;
+    top: 0px;
 }

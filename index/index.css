@@ -14,7 +14,7 @@
 
 /* #region about */
 .about {
-    width: max(40vw, 40vh);
+    width: max(50vw, 50vh);
     margin: auto;
     border: 0.1vh solid #9ce;
     border-radius: 1vh;
@@ -22,7 +22,7 @@
     padding: 1vw;
 
     & > img {
-        width: max(25vw, 40vh);
+        width: max(30vw, 30vh);
         border-radius: 1vh;
     }
 
