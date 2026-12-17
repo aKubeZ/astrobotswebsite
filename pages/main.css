@@ -55,7 +55,7 @@ html, body {
 /* #region background */
 body {
     background-color: #000;
-    background-image: url('./resources/images/starrynightsky.png');
+    background-image: url('/resources/images/starrynightsky.png');
     text-align: center
 }
 
