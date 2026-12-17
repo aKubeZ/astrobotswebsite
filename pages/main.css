@@ -1,24 +1,24 @@
 /* #region fonts */
 @font-face {
     font-family: 'Bebas Neue';
-    src: url('./resources/fonts/bebasneue/BebasNeue-Regular.ttf') format('truetype'),
-         url('./resources/fonts/bebasneue/BebasNeue-Regular.woff') format('woff');
+    src: url('/resources/fonts/bebasneue/BebasNeue-Regular.ttf') format('truetype'),
+         url('/resources/fonts/bebasneue/BebasNeue-Regular.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Audiowide';
-    src: url('./resources/fonts/audiowide/Audiowide-Regular.ttf') format('truetype'),
-         url('./resources/fonts/audiowide/Audiowide-Regular.woff') format('woff');
+    src: url('/resources/fonts/audiowide/Audiowide-Regular.ttf') format('truetype'),
+         url('/resources/fonts/audiowide/Audiowide-Regular.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Poppins';
-    src: url('./resources/fonts/poppins/Poppins-Regular.ttf') format('truetype'),
-         url('./resources/fonts/poppins/Poppins-Regular.woff') format('woff');
+    src: url('/resources/fonts/poppins/Poppins-Regular.ttf') format('truetype'),
+         url('/resources/fonts/poppins/Poppins-Regular.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
