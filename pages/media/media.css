@@ -1,0 +1,16 @@
+.media {
+    width: max(50vw, 50vh);
+    background-color: #102;
+    border-radius: 1vh;
+    padding: 1vh;
+    border: 0.1vh solid #c9e;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+
+    & > a > img {
+        height: max(13vw, 13vh);
+    }
+}

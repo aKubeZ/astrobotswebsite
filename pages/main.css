@@ -47,7 +47,7 @@ html, body {
     padding: 1.5vh 1.5vw;
 
     & > div {
-        margin-bottom: 2vh;
+        margin: 1vh 0;
     }
 }
 /* #endregion */
@@ -124,5 +124,13 @@ a {
     font-family: 'Poppins', 'Verdana', 'Geneva', 'Tahoma', sans-serif;
     font-size: var(--p);
     margin: 0.5vh;
+}
+
+span.box {
+    font-family: monospace;
+    font-weight: 900;
+    border: .1vh solid #aff;
+    padding: 0.5vh;
+    border-radius: 0.5vh;
 }
 /* #endregion */
