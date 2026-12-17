@@ -40,10 +40,15 @@ html, body {
     padding: 0;
 }
 
-body {
+.main-content {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 1.5vh 1.5vw;
+
+    & > div {
+        margin-bottom: 2vh;
+    }
 }
 /* #endregion */
 
@@ -51,7 +56,6 @@ body {
 body {
     background-color: #000;
     background-image: url('./resources/images/starrynightsky.png');
-    /* background-repeat: no-repeat; */
     text-align: center
 }
 
@@ -72,14 +76,16 @@ h1 {
     font-family: 'Bebas Neue', 'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif;
     font-weight: 1000;
     font-size: var(--h1);
-    margin: 2vh;
+    margin: 0;
+    line-height: 1;
 }
 
 h2 {
     color: #01c;
     font-family: 'Audiowide', 'Courier New', 'Courier', monospace;
     font-size: var(--h2);
-    margin: 1.5vh;
+    margin: 0;
+    line-height: 1;
 }
 
 h3 {

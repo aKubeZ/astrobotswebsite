@@ -1,22 +1,12 @@
 /* #region title */
-.team-name {
-    margin: 0;
-    line-height: 1;
-}
 
-.team-number {
-    color: #01c;
-    margin-bottom: 0;
-    line-height: 1;
-    text-decoration: none;
-}
+/* i deleted everything here so um */
+
 /* #endregion */
 
 /* #region about */
 .about {
     width: max(50vw, 50vh);
-    margin: auto;
-    margin-bottom: 2vh;
     border: 0.1vh solid #9ce;
     border-radius: 1vh;
     background-color: #002;
@@ -45,6 +35,35 @@
     display: grid;
     grid-template-rows: repeat(2, auto);
     grid-template-columns: repeat(5, auto);
+    row-gap: max(1vh, 1vw);
+
+    & > figure {
+        width: min-content;
+        margin: auto;
+    }
+
+    & > figure > div {
+        width: max(10vh, 10vw);
+        height: max(10vh, 10vw);
+        background-color: #aff;
+        border-radius: 1vh;
+        margin: auto;
+    }
+}
+/* #endregion */
+
+/* #region mentors */
+.mentors {
+    width: max(55vw, 55vh);
+    background-color: #102;
+    border-radius: 1vh;
+    border: 0.1vh solid #aac;
+}
+
+.mentors-grid {
+    display: grid;
+    grid-template-rows: repeat(1, auto);
+    grid-template-columns: repeat(4, auto);
     row-gap: max(1vh, 1vw);
 
     & > figure {
