@@ -23,6 +23,16 @@
 }
 /* #endregion */
 
+/* #region mission */
+.mission {
+    width: max(40vw, 40vh);
+    background-color: #102;
+    border-radius: 1vh;
+    border: 0.1vh solid #77f;
+}
+
+/* #endregion */
+
 /* #region members */
 .members {
     width: max(65vw, 65vh);
