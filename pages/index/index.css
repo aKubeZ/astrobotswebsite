@@ -29,6 +29,11 @@
     background-color: #102;
     border-radius: 1vh;
     border: 0.1vh solid #77f;
+    padding: 1vh;
+
+    & > p {
+        font-size: calc(1.2 * var(--p));        
+    }
 }
 
 /* #endregion */
